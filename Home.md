@@ -6,6 +6,12 @@
 
 
 
-#### This is how the code works
+#### The given flow chart shows how the code works!!
 
 <img src="https://user-images.githubusercontent.com/110659240/210072251-87019b12-2e9a-4cd2-a7ab-f30a01d32490.png" width="900" height="2000">
+
+### Needs to be implemented
+
+1. No scheduled code running yet, manually running.
+2. Not placed in a common share point.
+3. Not maintaining 20 years data - removal of old date data while appending the new is not implemented.
